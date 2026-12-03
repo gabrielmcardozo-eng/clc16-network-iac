@@ -10,8 +10,8 @@ variable "environment" {
   default     = "dev"
 
   validation {
-    condition     = contains(["dev", "prod"], var.environment)
-    error_message = "O ambiente deve ser dev ou prod."
+    condition     = contains(["dev", "prod", "PRD"], var.environment)
+    error_message = "O ambiente deve ser dev, prod ou PRD."
   }
 }
 
@@ -54,5 +54,10 @@ variable "subnet_layout" {
 }
 variable "flow_logs_bucket" {
   description = "Bucket S3 de destino dos VPC Flow Logs"
+  type        = string
+}
+
+variable "vpc_name" {
+  description = "Nome da VPC"
   type        = string
 }
