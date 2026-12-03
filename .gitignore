@@ -10,7 +10,8 @@ form plugins
 tfplan
 
 # Sensitive variables and credentials
-*.tfvars
+*.tfvar
+!terraform.tfvarss
 *.tfvars.json
 *.tfbackend
 .env
