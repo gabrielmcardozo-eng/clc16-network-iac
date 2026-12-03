@@ -52,3 +52,7 @@ variable "subnet_layout" {
     }
   }
 }
+variable "flow_logs_bucket" {
+  description = "Bucket S3 de destino dos VPC Flow Logs"
+  type        = string
+}
