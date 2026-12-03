@@ -1,0 +1,29 @@
+form plugins
+**/.terraform/*
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Terraform plans
+*.tfplan
+tfplan
+
+# Sensitive variables and credentials
+*.tfvars
+*.tfvars.json
+*.tfbackend
+.env
+.env.*
+*.pem
+*.key
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
